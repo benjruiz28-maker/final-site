@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap');
+
+body {
+    font-family: 'Outfit', sans-serif !important;
+}
+
+.navbar, .navbar-brand {
+    font-family: 'Outfit', sans-serif !important;
+}
+
+.bg-color1{
+    background-color: rgb(255, 15, 15);
+    height: 25vh;
+}
+
+.bg-color2{
+    background-color: rgb(0, 68, 255);
+    height: 25vh;
+}
+
+.bg-color3{
+    background-color: rgb(225, 0, 255);
+    height: 25vh;
+}
+
+.bg-color4{
+    background-color: rgb(255, 238, 0);
+    height: 25vh;
+}
+
+.bg-color5{
+    background-color: rgb(0, 255, 34);
+    height: 100vh;
+}
+
+.bg-colorextra{
+    background-color: rgb(243, 209, 217);
+    height: 10vh;
+}
+
+/* --- DARK MODE NEATNESS IMPROVEMENTS --- */
+[data-bs-theme="dark"] {
+    --bs-body-bg: #121212;
+    --bs-body-color: #e4e6eb;
+    --bs-tertiary-bg: #18191a;
+    --bs-secondary-bg: #242526;
+    --bs-card-bg: #1e1e1e;
+    --bs-border-color: rgba(255, 255, 255, 0.08);
+}
+
+[data-bs-theme="dark"] .card {
+    border: 1px solid var(--bs-border-color);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4) !important;
+}
+
+[data-bs-theme="dark"] .text-muted,
+[data-bs-theme="dark"] .text-secondary {
+    color: #b0b3b8 !important;
+}
+
+[data-bs-theme="dark"] .shadow-sm { box-shadow: 0 .125rem .25rem rgba(0,0,0,.6) !important; }
+[data-bs-theme="dark"] .shadow { box-shadow: 0 .5rem 1rem rgba(0,0,0,.7) !important; }
+[data-bs-theme="dark"] .shadow-lg { box-shadow: 0 1rem 3rem rgba(0,0,0,.8) !important; }
+
+/* Blending effect for the main banner images to cleanly vanish into the dark background */
+[data-bs-theme="dark"] .position-relative.text-center.text-white > img {
+    opacity: 0.85;
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
+}
+[data-bs-theme="dark"] .position-relative.text-center.text-white.shadow {
+    box-shadow: none !important;
+}
+
+/* Accordion fix for smooth contrast */
+[data-bs-theme="dark"] .accordion-item {
+    background-color: var(--bs-card-bg);
+    border-color: var(--bs-border-color);
+}
+[data-bs-theme="dark"] .accordion-button {
+    background-color: var(--bs-card-bg);
+    color: var(--bs-body-color);
+}
+[data-bs-theme="dark"] .accordion-button:not(.collapsed) {
+    background-color: #242526;
+    color: #e4e6eb;
+}
+
+[data-bs-theme="dark"] h1, 
+[data-bs-theme="dark"] h2, 
+[data-bs-theme="dark"] h3, 
+[data-bs-theme="dark"] h4, 
+[data-bs-theme="dark"] h5, 
+[data-bs-theme="dark"] h6 {
+    color: #f5f6f7;
+}
+
+/* Enhance Navbar readability */
+[data-bs-theme="dark"] .navbar {
+    background-color: #0c4329 !important; /* Extremely neat and subtle deep green */
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+/* Global Navbar Spacing */
+@media (min-width: 992px) {
+    .navbar-nav .nav-item {
+        margin-left: 0.4rem;
+        margin-right: 0.4rem;
+    }
+}
+
+.navbar-nav .nav-link {
+    text-decoration: underline !important;
+    text-decoration-color: rgba(255, 255, 255, 0.6) !important;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1px;
+}
